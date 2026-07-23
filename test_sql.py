@@ -33,5 +33,5 @@ df2.to_sql(
 
 print("\nCloud connection successfull\n")
 
-# df=pd.read_sql("select * from sys.tables",con=engine)
-# print(df)
+df=pd.read_sql("select * from regionsData",con=engine)
+print(df)
